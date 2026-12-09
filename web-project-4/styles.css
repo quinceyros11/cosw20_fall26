@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=BBH+Bogle&family=Changa+One:ital@0;1&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --primary-color: #0a3cdf;
+  --accent-color: #06b6d4;
+  --background-color: aqua;
+  --text-color: #8da8a6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  #navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100vh;
+    background-color: aqua;
+    padding: 30px;
+    overflow-y: auto;
+  }
+
+  #navbar h1 {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    font-size: 25px;
+  }
+
+  .nav-link {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 10px;
+    border-bottom: 1px solid #334155;
+  }
+
+  .nav-link:hover {
+    background-color: var(--accent-color)
+    color: #102033;
+  }
+
+  #main-doc {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-left: 300px;
+    padding: 50px;
+    max-width:1100px;
+  }
+
+  .main-section {
+    background-color: beige;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid var(--accent-color);
+  }
+
+  .main-section header {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weightL 700;
+    color: var(--primary-color)
+    margin-bottom: 20px;
+  }
+
+  .main-section code {
+    display: block;
+    background-color: #334155;
+    color: #67e8f9;
+    padding: 12px;
+    border-radiusL 10px;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+  }
+
+  .main-section img {
+    max-width: 100%;
+    height: auto;
+    margin: 15px 0;
+  }
+
+  .main-section li {
+    margin: 10px 0;
+  }
+
+  footer {
+    margin-left: 300px;
+    padding: 20px;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: white;
+  }
+
+  /* Mobile layout */
+  @media (max-width: 700px) {
+    #navbar {
+      position: relative;
+      width: 100%;
+      height: auto;
+    }
+
+    #main-doc {
+      margin-left: 0;
+      padding: 15px;
+    }
+
+    footer {
+      margin-left: 0;
+    }
+
+    .main-section {
+      padding: 18px;
+    }
+  }
+  

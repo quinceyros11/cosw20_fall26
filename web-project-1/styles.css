@@ -1,0 +1,15 @@
+* {
+  font-family: "Courier New", Courier, monospace "Courier", Arial, Helvetica,
+    sans-serif;
+}
+h1 {
+  color: aquamarine;
+}
+p {
+  color: blue;
+  font-size: 150%;
+}
+body {
+  text-align: center;
+  background-color: deepskyblue;
+}

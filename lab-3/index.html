@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FlexFlix — Stream the Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="#">FlexFlix</a>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Series</a></li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <p class="eyebrow">Now streaming</p>
+        <h1>Div Hard</h1>
+        <p>One developer. One unclosed tag. Forty floors of nested divs.</p>
+        <a class="btn" href="#">Play</a>
+    </section>
+
+    <div class="layout">
+        <main>
+            <h2>Trending this week</h2>
+            <div class="row">
+                <article class="card">
+                    <img class="poster" src="images/fast-and-flexbox.png" alt="Fast &amp; Flexbox movie poster">
+                    <div class="info">
+                        <h3>Fast &amp; Flexbox</h3>
+                        <p>Items race to fill the available space.</p>
+                        <a class="btn" href="#">Watch</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="poster" src="images/the-last-semicolon.png" alt="The Last Semicolon movie poster">
+                    <div class="info">
+                        <h3>The Last Semicolon</h3>
+                        <p>A lone declaration holds an entire stylesheet together. When it goes missing, nothing below
+                            it works, and nobody can figure out why until the very last scene.</p>
+                        <a class="btn" href="#">Watch</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="poster" src="images/gap-year.png" alt="Gap Year movie poster">
+                    <div class="info">
+                        <h3>Gap Year</h3>
+                        <p>Margins are out. Gap is in.</p>
+                        <a class="btn" href="#">Watch</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="poster" src="images/wrap-battle.png" alt="Wrap Battle movie poster">
+                    <div class="info">
+                        <h3>Wrap Battle</h3>
+                        <p>Four cards, one row, not enough room. Who drops to the next line?</p>
+                        <a class="btn" href="#">Watch</a>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <aside>
+            <h2>Continue watching</h2>
+            <ul class="up-next">
+                <li><img class="thumb" src="images/404-page-not-found.png" alt="">
+                    <div>
+                        <h3>404: Page Not Found</h3>
+                        <p>Episode 3 · 12 min left</p>
+                    </div>
+                </li>
+                <li><img class="thumb" src="images/return-of-the-margin.png" alt="">
+                    <div>
+                        <h3>Return of the Margin</h3>
+                        <p>Episode 7 · 31 min left</p>
+                    </div>
+                </li>
+                <li><img class="thumb" src="images/the-box-model-identity.png" alt="">
+                    <div>
+                        <h3>The Box Model Identity</h3>
+                        <p>Episode 1 · 44 min left</p>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 FlexFlix. Built with flexbox.</p>
+        <p><a href="#">Help</a> · <a href="#">Privacy</a></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+body {
+  margin-right: 0%;
+  margin-left: 0%;
+  background-color: aqua;
+}
+
+h1 {
+  text-align: center;
+}
+
+label {
+  font-weight: bold;
+}
+
+img {
+  width: 100%;
+  max-width: 100%;
+}
+
+footer {
+  text-align: center;
+  color: blue;
+}

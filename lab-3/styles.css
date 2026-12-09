@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  line-height: 1.5;
+  background-color: #14141c;
+  color: #f5f3ec;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: #f5f3ec;
+}
+
+a:hover,
+a:focus {
+  color: #c58af9;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  margin: 0 0 12px;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+header,
+footer {
+  background-color: #0c0c12;
+  padding: 16px 32px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #c58af9;
+  text-decoration: none;
+  margin-right: auto;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+.hero {
+  padding: 32px;
+  background-color: #5f11a4;
+  background-image: linear-gradient(
+      90deg,
+      rgb(10 10 20 / 0.85),
+      rgb(10 10 20 / 0.2)
+    ),
+    url("images/div-hard-hero.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 45vh;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #f2e394;
+  color: #14141c;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: #ffffff;
+  color: #14141c;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  background-color: #232333;
+  border-radius: 8px;
+  overflow: hidden;
+  flex: 1 1 160px;
+  /*max-width: 240px;*/
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: flex;
+  align-items: flex-end;
+}
+
+.info {
+  padding: 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.info .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.up-next {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.up-next li {
+  padding: 10px 0;
+  border-bottom: 1px solid #2e2e40;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.up-next p {
+  font-size: 0.85rem;
+  color: #c9c6d6;
+  margin: 0;
+}
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex: 0 0 64px;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+footer p {
+  margin: 0;
+}
+/* ===== FLEXBOX LAYOUT PRACTICE LAB: we will build these together in class ===== */
+
+/* Task 1 — Footer stays down */
+
+/* Task 2 — Header: logo left, links right */
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+/* Task 3 — Hero: centered vertically */
+
+/* Task 4 — Main + sidebar that stacks */
+.layout {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding: 32px;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+main {
+  flex: 1 1 500px;
+  min-width: 0;
+}
+aside {
+  flex: 1 1 240px;
+}
+
+/* Task 5 — Card row that wraps */
+
+/* Task 6 — Buttons line up */
+
+/* Task 7 — Continue watching (image beside text) */
+
+/* Task 8 — Footer row */
