@@ -14,4 +14,30 @@ header {
   padding: 25px;
   text-align: center;
 }
-  
+
+nav {
+  margin-top: 20px;
+}
+nav a {
+  color: blue;
+  text-decoration: none;
+  margin: 15px;
+}
+nav a:hover,
+nav a:focus {
+  color: #72c5fd;
+}
+section {
+  padding: 40px 25px;
+  max-width: 1000px;
+}
+h2 {
+  margin-bottom: 20px;
+  color: #172554;
+}
+footer {
+  background-color: #172554;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
